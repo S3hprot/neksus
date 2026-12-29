@@ -1,0 +1,10 @@
+.paused *{animation-play-state:paused!important}
+.vm{padding:5px 4px 5px 18px}.vm input{width:70px;margin-left:auto}.vm.talk{background:#3ee6b01f;border-radius:10px}
+.vpanel{background:#ffffff0d;border-radius:14px;padding:8px;margin:8px 0;animation:arrive .3s}
+.lvl{height:6px;background:#0006;border-radius:3px;overflow:hidden}.lvl i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3ee6b0,#ffd86b);transition:width .1s}
+.snd{display:inline-flex;gap:1px}.link{background:none;border:0;text-decoration:underline}
+.acc{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;border-bottom:1px solid #ffffff1a}.acc.req{background:#ffb02e26}.acc .vbar{width:100%}
+.set16 .aura{background:repeating-conic-gradient(#ff4a1f55 0 6deg,transparent 6deg 30deg);animation:turn 8s linear infinite}
+.set17 .aura{background:conic-gradient(#9a7dff66,transparent,#5ef2ff55,transparent,#9a7dff66);animation:turn 6s linear infinite}
+.set18 .aura{background:linear-gradient(115deg,transparent 35%,#ffd86b88 50%,transparent 65%);animation:sway 3s ease-in-out infinite alternate}
+.item.set16,.item.set17,.item.set18{border-color:#ffd86b}
