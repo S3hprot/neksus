@@ -1,0 +1,7 @@
+.at{background:#8a7dff40;color:#c9c2ff;border-radius:6px;padding:0 4px;font-weight:600}.ping{background:#ffd86b1c;box-shadow:inset 3px 0 #ffd86b}
+#sug{display:flex;flex-wrap:wrap;gap:6px;padding:6px 12px}#sug[hidden],#vdock[hidden]{display:none}
+#vdock{display:flex;justify-content:center;gap:8px;padding:8px;flex-shrink:0}
+#vdock button{display:flex;flex-direction:column;align-items:center;min-width:58px;padding:8px 6px;font-size:20px;border-radius:16px}
+#vdock small{font-size:10px}#vdock .off{background:#e5484d;color:#fff}
+.vm{cursor:pointer}.vm small{margin-left:auto}.vpanel summary{cursor:pointer;padding:6px}
+.meter{height:6px;background:#0006;border-radius:3px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3ee6b0,#ffd86b)}
